@@ -1,0 +1,11 @@
+{
+  "name": "apsx-stack",
+  "version": "0.1.0",
+  "description": "โหมดทำงานแบบวิศวกรสำหรับ repo aws-server ของ APSX Platform: หาต้นเหตุก่อนแก้ · พิสูจน์ก่อนบอกว่าเสร็จ · wiki ก่อนเสมอ · ไม่ deploy เอง — มีคำอธิบายภาษาไทยกำกับ",
+  "author": {
+    "name": "APSTH Co., Ltd.",
+    "url": "https://www.apsth.com"
+  },
+  "license": "MIT",
+  "keywords": ["apsx", "workflow", "principles", "subagents", "thai"]
+}

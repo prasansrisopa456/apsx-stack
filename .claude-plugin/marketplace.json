@@ -1,0 +1,25 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "apsx-dev",
+  "description": "Plugin สำหรับทีมพัฒนา APSX Platform — ชุด skill ทำงานแบบวิศวกร ปรับให้ตรงกฎของ repo aws-server",
+  "owner": {
+    "name": "APSTH Co., Ltd.",
+    "url": "https://www.apsth.com"
+  },
+  "metadata": {
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "apsx-stack",
+      "source": "./plugins/apsx-stack",
+      "displayName": "APSX Stack — โหมดทำงานของทีมพัฒนา",
+      "description": "โหมดทำงานแบบวิศวกรสำหรับ repo aws-server: หาต้นเหตุก่อนแก้ · พิสูจน์ก่อนบอกว่าเสร็จ · wiki ก่อนเสมอ · ไม่ deploy เอง",
+      "version": "0.1.0",
+      "category": "development",
+      "tags": ["apsx", "workflow", "thai", "go", "nextjs"],
+      "author": { "name": "APSTH Co., Ltd." },
+      "strict": true
+    }
+  ]
+}
