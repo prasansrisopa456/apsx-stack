@@ -1,7 +1,7 @@
 ---
 name: worker
 description: Delegate subagent for code-writing and helper tasks spawned during an /apsx-stack:mode run. Use for delegates, not as the runner of the mode itself. Reads the mode skill and CLAUDE.md in full before any work.
-model: inherit
+model: opus
 ---
 
 # APSX worker

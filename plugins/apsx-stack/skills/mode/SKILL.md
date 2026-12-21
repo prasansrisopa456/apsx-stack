@@ -85,12 +85,12 @@ Each entry names when it applies. The full rule is in [principles.md](principles
 
 ## Subagents
 
-> **ไทย:** งานค้นอ่านอย่างเดียวใช้ `Explore` · งานเขียนโค้ดใช้ `apsx-stack:worker` · ไม่ต้องระบุโมเดล (ใช้ตัวเดียวกับ session)
+> **ไทย:** งานค้นอ่านอย่างเดียวใช้ `Explore` · งานเขียนโค้ดใช้ `apsx-stack:worker` (รันบน Opus ตามไฟล์ agent) · ไม่ต้องระบุโมเดล
 > ผู้สั่งงานต้องตรวจ diff ของ subagent เองทุกครั้ง
 
 - Read-only exploration → `subagent_type: "Explore"`. The brief also says "do not edit files". Check `git status` afterward.
 - Code-writing delegates → `subagent_type: "apsx-stack:worker"`. If that type is not offered, use `general-purpose`.
-- Omit `model` and `effort` so the subagent runs on the session model, unless the user names one.
+- Omit `model` and `effort`: the worker runs on the model its agent file sets (opus), `Explore` on its own default. Pass `model` only when the user names one.
 - Give file paths, not pasted file contents. State the scope, the data shape, and the success check.
 - You own every subagent's work. Review its diff and write your own summary.
 - Small tasks need no subagent. Delegate when the work is parallel, or when reading would flood this conversation.
