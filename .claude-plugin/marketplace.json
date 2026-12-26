@@ -15,7 +15,7 @@
       "source": "./plugins/apsx-stack",
       "displayName": "APSX Stack — โหมดทำงานของทีมพัฒนา",
       "description": "โหมดทำงานแบบวิศวกรสำหรับ repo aws-server: หาต้นเหตุก่อนแก้ · พิสูจน์ก่อนบอกว่าเสร็จ · wiki ก่อนเสมอ · ไม่ deploy เอง",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "development",
       "tags": ["apsx", "workflow", "thai", "go", "nextjs"],
       "author": { "name": "APSTH Co., Ltd." },

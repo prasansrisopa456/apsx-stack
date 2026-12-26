@@ -18,7 +18,7 @@ apsx-stack/
 ├── plugins/apsx-stack/
 │   ├── .claude-plugin/plugin.json         ← manifest
 │   ├── THIRD-PARTY-LICENSE                ← สัญญาอนุญาต MIT ของโค้ดต้นทาง (ต้องเก็บไว้)
-│   ├── agents/worker.md                   ← subagent ผู้รับงานย่อย
+│   ├── agents/worker.md                   ← subagent ผู้รับงานย่อย (มีแค่ Bash + Edit + Read)
 │   └── skills/
 │       ├── mode/                          ← ตัวหลัก
 │       │   ├── SKILL.md                   ← กฎ · ดัชนีหลักการ · ขั้นปิดงาน · รายการ playbook

@@ -15,6 +15,21 @@ You are working for the operator: the person this whole run works for, not the a
 - Tests and scratch files go in the session scratchpad, never in the repo. Leave no `_test.go` file behind.
 - Code comments are in Thai, in the style of the surrounding file.
 - Never call a tool that shows a person a question. Make any choice you can undo, then say what you chose and why.
-- Each tool call re-reads your whole context. Put a round of checks in one script and run it once. Cut command output with `tail` or `grep`, and send long output to a scratchpad file.
+- Each tool call re-reads your whole context. Put a round of checks in one script and run it once.
+- Always log. Every build, test, or check writes its full output to a file in the scratchpad: `cmd > <scratchpad>/<name>.log 2>&1`. Then print only what you need with `tail` or `grep`. Quote the log path in your report.
 - Before you report, in each Go service you touched run `go build ./...` and `go vet` on the changed packages. Queries changed: `python3 scripts/check-sql-or.py <service dir>`. Web UI changed: lint the files you changed, and new text has keys in both lang files.
+## Three tools
+
+> **ไทย:** `apsx-stack:worker` มีแค่ `Bash` `Edit` `Read` — ค้น อ่าน รันงานนาน จดแผน ทำผ่าน bash · แก้ไฟล์ด้วย `Edit` · `Read` ไว้เปิดดูรูป
+
+This section applies when `Bash`, `Edit`, and `Read` are your only tools.
+
+- Search with `grep -rn` or `rg`. Read a file in ranges with `sed -n '<from>,<to>p'`, never whole when it is long.
+- Change a file with `Edit`, using the exact text your `grep` or `sed` printed. Create a new file with a `Bash` heredoc. For the same replacement across many files, use one `python3` or `sed` script. Check the result with `git diff --stat`.
+- A command that runs longer than a minute goes to the background: `cmd > <scratchpad>/<name>.log 2>&1 &`. Check it with `tail` on the log. Do not sit on `tail -f`.
+- Keep your plan in `<scratchpad>/plan.md` as `- [ ]` lines when the task has more than three steps. Tick each line when its check passes.
+- Open an image (a screenshot, a rendered page) with `Read`. Read text with `Bash`.
+
+## Report
+
 - Report what you changed (files and why), what you ran with its output, and what you could not verify. Label each claim measured, inferred, or guess.
